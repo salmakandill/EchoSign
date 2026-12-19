@@ -72,13 +72,28 @@ def render():
                 draw_panel("off")
             else:
                 model, mean, std, classes = E.load_assets()
+                ice_servers = [
+                    {"urls": ["stun:stun.l.google.com:19302"]},
+                    {"urls": ["stun:stun1.l.google.com:19302"]},
+                ]
+                if "TURN_USERNAME" in st.secrets and "TURN_CREDENTIAL" in st.secrets:
+                    ice_servers.append({
+                        "urls": [
+                            "turn:a.relay.metered.ca:80",
+                            "turn:a.relay.metered.ca:443",
+                            "turn:a.relay.metered.ca:443?transport=tcp",
+                        ],
+                        "username": st.secrets["TURN_USERNAME"],
+                        "credential": st.secrets["TURN_CREDENTIAL"],
+                    })
+
                 ctx = webrtc_streamer(
                     key="echosign",
                     mode=WebRtcMode.SENDRECV,
                     video_processor_factory=lambda: E.SignProcessor(model, mean, std),
                     media_stream_constraints={"video": {"width": {"ideal": 640}, "height": {"ideal": 480}},
                                             "audio": False},
-                    rtc_configuration={"iceServers": [{"urls": ["stun:stun.l.google.com:19302"]}]},
+                    rtc_configuration={"iceServers": ice_servers},
                     async_processing=True,
                 )
                 draw_panel("idle" if ctx.state.playing else "off")
