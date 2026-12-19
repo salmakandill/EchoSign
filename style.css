@@ -105,6 +105,7 @@ line-height: 1.12;
 font-weight: 800;
 margin: 22px 0 14px;
 letter-spacing: -1px;
+color: var(--text);
 }
 
 .hero h1 span {
