@@ -1,4 +1,3 @@
-"""Home page."""
 from ui import icon, footer, hero_media, html, nav
 
 

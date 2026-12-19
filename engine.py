@@ -31,12 +31,12 @@ POSE_CONF, HAND_CONF, MAX_GAP = 0.5, 0.3, 6
 USE_FACE = False
 
 # live segmentation (tune these)
-SIGN_FRAMES = T       # a sign is cut after exactly this many frames (the training length)
-PRE_FRAMES = 4        # frames kept from before the hands appeared (count toward SIGN_FRAMES)
-START_FRAMES = 3      # consecutive frames with hands to start a sign
-END_SEC = 1.0         # hands gone this long before SIGN_FRAMES -> short sign, cut early
-MIN_SIGN_SEC = 0.4    # shorter than this = noise
-COOLDOWN_SEC = 1.0    # pause after each sign so the user can lower their hands
+SIGN_FRAMES = T      
+PRE_FRAMES = 4       
+START_FRAMES = 3      
+END_SEC = 1.0        
+MIN_SIGN_SEC = 0.4   
+COOLDOWN_SEC = 1.0  
 
 N_POSE, N_HAND = 33, 21
 N_PTS = N_POSE + 2 * N_HAND
