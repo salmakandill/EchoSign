@@ -94,24 +94,19 @@ display: inline-block;
 padding: 5px 12px;
 border: 1px solid var(--line);
 border-radius: 999px;
-font-size: 12px;
+font-size: 15px;
 color: var(--muted);
 background: rgba(59, 108, 246, .08);
 }
 
-.hero h1 {
-font-size: 54px;
-line-height: 1.12;
-font-weight: 800;
-margin: 22px 0 14px;
-letter-spacing: -1px;
-color: var(--text);
-margin: 18px auto 22px;
-max-width: 900px;
+.hero h1 .white-text {
+color: #f8fafc !important;
+font-size: 74px;
 }
 
-.hero h1 span {
-color: var(--blue);
+.hero h1 .blue-text {
+color: #4f75ff !important;
+font-size: 74px;
 }
 
 .hero p {

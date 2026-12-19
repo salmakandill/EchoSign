@@ -7,11 +7,14 @@ def render():
     <div class="hero">
       <span class="badge">● Innovate. Connect. Include.</span>
 
-      <h1>Redefining Communication<br>
-      <span>for a More Inclusive</span>
-      <br>World.</h1>
-      <p>EchoSign uses AI to translate Arabic Sign Language into text in real time, so everyone,
-      regardless of ability, can learn, work, and thrive.</p>
+      <h1>
+    <span class="white-text">Redefining Communication</span><br>
+    <span class="blue-text">for a More Inclusive</span><br>
+    <span class="white-text">World.</span>
+      </h1>
+
+      <p>We harness AI to break communication barriers and create a world where everyone - 
+      regardless of ability - can learn, work, and thrive..</p>
       <a class="btn" href="?page=translate" target="_self">Get Started →</a>
       <div class="stage"><div class="screen">
         <span class="tag"><i></i>Live ArSL Tracking</span>{hero_media()}
