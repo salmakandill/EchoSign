@@ -1,10 +1,7 @@
 libgl1
 libglib2.0-0
-<<<<<<< HEAD
 libegl1
 libgles2
 libsm6
 libxext6
 libxrender1
-=======
->>>>>>> 071607df82b12f2ef5a78ca1ed1928d6c9287d7f
